@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlm-video-qa-critic"
+version = "1.0.0"
+description = "Closed-loop video QA validator for 9:16/4:5 mobile safe zones, facial occlusion, caption pacing, post-VO outro tails, and VLM JSON report schemas."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "ShendonC"}
+]
+keywords = ["video-qa", "vlm", "safe-zone", "captions", "computer-vision", "quality-assurance"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Video",
+]
+
+[project.scripts]
+vlm-video-qa-critic = "vlm_video_qa_critic.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vlm_video_qa_critic*"]
