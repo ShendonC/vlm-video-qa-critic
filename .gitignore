@@ -12,6 +12,7 @@ htmlcov/
 *.mp4
 *.mov
 *.png
+!docs/assets/*.png
 *.jpg
 *.log
 .DS_Store
